@@ -21,7 +21,7 @@ Engineering student focused on cybersecurity research, with an emphasis on post-
 ## Current Work
 
 - Studying security implications in a **post-quantum computing landscape**  
-- Exploring applications of **machine learning in threat detection**  
+- Exploring applications of **machine learning **  
 - Strengthening practical skills in **system and network security**  
 
 ---
@@ -52,19 +52,6 @@ Engineering student focused on cybersecurity research, with an emphasis on post-
 ![Express](https://img.shields.io/badge/Express-black?style=for-the-badge&logo=express)
 ![VS Code](https://img.shields.io/badge/VS_Code-blue?style=for-the-badge&logo=visualstudiocode)
 
----
-
-## Cybersecurity Background
-
-- Network Security Fundamentals  
-- Cryptography (Classical & Modern Basics)  
-- SIEM & Log Analysis  
-- Threat Detection & Incident Response  
-- Vulnerability Assessment  
-- Identity & Access Management (IAM)  
-- Security Policies and Risk Management  
-
-Certified via **Google Cybersecurity Certification**
 
 ---
 
