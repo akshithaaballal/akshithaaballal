@@ -55,15 +55,6 @@ Engineering student focused on cybersecurity research, with an emphasis on post-
 
 ---
 
-## GitHub Metrics
-
-![Akshithaa's GitHub stats](https://github-readme-stats.vercel.app/api?username=akshithaaballal&show_icons=true&theme=tokyonight)
-
-![GitHub Streak](https://streak-stats.demolab.com?user=akshithaaballal&theme=tokyonight)
-
-![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=akshithaaballal&layout=compact&theme=tokyonight)
-
----
 
 ## Contact
 
