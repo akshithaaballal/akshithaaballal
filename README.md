@@ -21,7 +21,7 @@ Engineering student focused on cybersecurity research, with an emphasis on post-
 ## Current Work
 
 - Studying security implications in a **post-quantum computing landscape**  
-- Exploring applications of **machine learning **  
+- Exploring applications of **machine learning**  
 - Strengthening practical skills in **system and network security**  
 
 ---
