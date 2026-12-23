@@ -61,15 +61,16 @@ Information Science Engineering student focused on cybersecurity, post-quantum c
 
 ---
 
-<p align="center">
-  <i>"Security is a moving target. I am learning how to move faster."</i>
-</p>
-
----
-
 ## Research & Publications
 
 - **NQComp 2027** — Accepted Research Paper  
   Research in post-quantum cryptography and secure computing.
+
+---
+
+<p align="center">
+  <i>"Security is a moving target. I am learning how to move faster."</i>
+</p>
+
 
 
